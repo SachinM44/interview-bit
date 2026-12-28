@@ -9,6 +9,6 @@ def towSum(target, numbers):
 
 
 target = 3
-numbers = [2, 3, 4, 5, 1, 3, 4]
+numbers = [2, 3, 4, 5, 1, 1, 3, 4]
 
 print(towSum(target, numbers))

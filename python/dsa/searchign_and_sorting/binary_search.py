@@ -29,3 +29,7 @@ array = [
 target = 5
 
 print(binary_seach(array, target))
+
+
+# so when  u need to sort , like when u get it if not sorted , u can use this to sort :
+array.sort()
